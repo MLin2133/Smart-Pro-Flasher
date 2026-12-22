@@ -1,0 +1,62 @@
+[
+  {
+    "title": "⛽ Smarter Tankpreis-Monitor Pro",
+    "name": "Smarter Tankpreis-Monitor Pro",
+    "version": "1.0",
+    "chip": "ESP8266",
+    "firmware": "firmware/tankpreis.bin",
+    "hotspot": "Tankpreis-Setup",
+    "dashboard": "http://benzin.local",
+    "note": ""
+  },
+  {
+    "title": "⚡ Smarter Strompreis-Monitor Pro",
+    "name": "Smarter Strompreis-Monitor Pro",
+    "version": "1.0",
+    "chip": "ESP8266",
+    "firmware": "firmware/strompreis.bin",
+    "hotspot": "Strompreis-Setup",
+    "dashboard": "http://strom.local",
+    "note": ""
+  },
+  {
+    "title": "📈 Smarter Aktien-Monitor Pro",
+    "name": "Smarter Aktien-Monitor Pro",
+    "version": "1.0",
+    "chip": "ESP8266",
+    "firmware": "firmware/aktien.bin",
+    "hotspot": "Aktien-Setup",
+    "dashboard": "http://aktien.local",
+    "note": ""
+  },
+  {
+    "title": "🕰️ Smarte Fallblattuhr Pro (12V)",
+    "name": "Smarte Fallblattuhr Pro (12V)",
+    "version": "1.0",
+    "chip": "ESP8266",
+    "firmware": "firmware/fallblattuhr.bin",
+    "hotspot": "Fallblattuhr-Setup",
+    "dashboard": "http://fallblattuhr.local",
+    "note": ""
+  },
+  {
+    "title": "🔔 Smarte Türklingel Pro",
+    "name": "Smarte Türklingel Pro",
+    "version": "1.0",
+    "chip": "ESP8266",
+    "firmware": "firmware/tuerklingel.bin",
+    "hotspot": "Tuerklingel-Setup",
+    "dashboard": "http://klingel.local",
+    "note": ""
+  },
+  {
+    "title": "🐷 Smarte Spardose Pro",
+    "name": "Smarte Spardose Pro",
+    "version": "1.0",
+    "chip": "ESP8266",
+    "firmware": "firmware/spardose.bin",
+    "hotspot": "Spardose-Setup",
+    "dashboard": "http://spardose.local",
+    "note": "RX/TX beim Flashen kurz abziehen!"
+  }
+]
