@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circuit Boards &amp; Grain – ESP8266 Web-Flasher</title>
+  <style>
+    :root {
+      --bg: #121212;
+      --card: #1e1e1e;
+      --text: #f5f5f5;
+      --muted: #aaaaaa;
+      --accent: #4caf50;
+      --border: #2e2e2e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      width: 100%;
+      max-width: 620px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    }
+    h1 {
+      margin: 0 0 6px 0;
+      font-size: 1.45rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+      line-height: 1.45;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+    select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #3c3c3c;
+      background: #282828;
+      color: var(--text);
+      font-size: 1rem;
+      margin-bottom: 14px;
+      cursor: pointer;
+    }
+    .info-box {
+      background: #252525;
+      border-left: 4px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #dddddd;
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+    .flash-area {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 10px 0 4px 0;
+    }
+    esp-web-install-button {
+      --esp-tools-button-color: #4caf50;
+      --esp-tools-button-text-color: #ffffff;
+      --esp-tools-button-border-radius: 10px;
+    }
+    .unsupported {
+      color: #ff8a80;
+      font-size: 0.9rem;
+      text-align: center;
+      background: rgba(244, 67, 54, 0.12);
+      padding: 10px 14px;
+      border-radius: 8px;
+    }
+    ol {
+      margin: 8px 0 0 0;
+      padding-left: 20px;
+      color: #d6d6d6;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .links a {
+      color: #81c784;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>⚡ Circuit Boards &amp; Grain – Web-Flasher</h1>
+      <div class="subtitle">
+        Installiere die fertige Firmware für deine <strong>ESP8266 Smart Pro</strong> Projekte direkt über den Browser – ganz ohne Arduino IDE und ohne Code-Anpassung.
+      </div>
+
+      <label for="projectSelect">1. Projekt auswählen:</label>
+      <select id="projectSelect">
+        <option value="manifests/tankpreis.json">⛽ Smarter Tankpreis-Monitor Pro</option>
+        <option value="manifests/strompreis.json">⚡ Smarter Strompreis-Monitor Pro</option>
+        <option value="manifests/aktien.json">📈 Smarter Aktien-Monitor Pro</option>
+        <option value="manifests/fallblattuhr.json">🕰️ Smarte Fallblattuhr Pro (12V)</option>
+        <option value="manifests/tuerklingel.json">🔔 Smarte Türklingel Pro</option>
+        <option value="manifests/spardose.json">🐷 Smarte Spardose Pro</option>
+      </select>
+
+      <div class="info-box" id="projectHint">
+        <strong>Hotspot nach dem Flashen:</strong> <code>Tankpreis-Setup</code> &bull;
+        <strong>Web-Dashboard:</strong> <code>http://benzin.local</code>
+      </div>
+
+      <div class="flash-area">
+        <esp-web-install-button id="installBtn" manifest="manifests/tankpreis.json">
+          <button slot="activate" style="background:#4caf50;color:#fff;border:none;padding:13px 26px;border-radius:10px;font-size:1rem;font-weight:700;cursor:pointer;">
+            🔌 Firmware jetzt per USB flashen
+          </button>
+          <span slot="unsupported" class="unsupported">
+            ⚠️ Dein Browser unterstützt WebSerial nicht. Bitte öffne diese Seite mit <strong>Google Chrome</strong>, <strong>Microsoft Edge</strong> oder <strong>Brave</strong> am PC.
+          </span>
+        </esp-web-install-button>
+      </div>
+    </div>
+
+    <div class="card">
+      <strong>📋 Kurzanleitung (3 Schritte):</strong>
+      <ol>
+        <li>Verbinde deinen <strong>Wemos D1 Mini (ESP8266)</strong> per Daten-USB-Kabel mit dem Computer (bei der <em>Spardose Pro</em> vorher RX/TX kurz abziehen).</li>
+        <li>Klicke auf <strong>„Firmware jetzt per USB flashen“</strong> und wähle den COM-Port (<code>CH340</code> / <code>CP2102</code>) aus.</li>
+        <li>Nach dem Neustart öffnet der ESP8266 seinen eigenen WLAN-Hotspot – verbinde dich damit und richte WLAN, API-Keys &amp; Passwort im Browser ein.</li>
+      </ol>
+    </div>
+
+    <div class="links">
+      <a href="https://github.com/MLin2133" target="_blank">GitHub (MLin2133)</a>
+      <span>•</span>
+      <a href="https://youtube.com/@MartinMakesTech" target="_blank">YouTube (@MartinMakesTech)</a>
+      <span>•</span>
+      <a href="https://github.com/sponsors/MLin2133" target="_blank">☕ Kaffee spendieren</a>
+    </div>
+  </div>
+
+  <script>
+    const hints = {
+      "manifests/tankpreis.json": "<strong>Hotspot:</strong> <code>Tankpreis-Setup</code> &bull; <strong>Dashboard:</strong> <code>http://benzin.local</code>",
+      "manifests/strompreis.json": "<strong>Hotspot:</strong> <code>Strompreis-Setup</code> &bull; <strong>Dashboard:</strong> <code>http://strom.local</code>",
+      "manifests/aktien.json": "<strong>Hotspot:</strong> <code>Aktien-Setup</code> &bull; <strong>Dashboard:</strong> <code>http://aktien.local</code>",
+      "manifests/fallblattuhr.json": "<strong>Hotspot:</strong> <code>Fallblattuhr-Setup</code> &bull; <strong>Dashboard:</strong> <code>http://fallblattuhr.local</code>",
+      "manifests/tuerklingel.json": "<strong>Hotspot:</strong> <code>Tuerklingel-Setup</code> &bull; <strong>Dashboard:</strong> <code>http://klingel.local</code>",
+      "manifests/spardose.json": "<strong>Hotspot:</strong> <code>Spardose-Setup</code> &bull; <strong>Dashboard:</strong> <code>http://spardose.local</code> (RX/TX beim Flashen kurz abziehen!)"
+    };
+
+    const select = document.getElementById("projectSelect");
+    const btn = document.getElementById("installBtn");
+    const hintBox = document.getElementById("projectHint");
+
+    select.addEventListener("change", () => {
+      btn.setAttribute("manifest", select.value);
+      hintBox.innerHTML = hints[select.value];
+    });
+  </script>
+</body>
+</html>

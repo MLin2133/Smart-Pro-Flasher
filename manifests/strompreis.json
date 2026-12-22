@@ -1,0 +1,13 @@
+{
+  "name": "Smarter Strompreis-Monitor Pro",
+  "version": "1.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP8266",
+      "parts": [
+        { "path": "../firmware/strompreis.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
