@@ -27,21 +27,6 @@ Browserbasierter **1-Klick-USB-Web-Flasher** (auf Basis von **ESP Web Tools** / 
 
 ---
 
-## 📥 Firmware-Dateien (`.bin`) direkt herunterladen
-
-Falls du die Firmware lieber manuell (z. B. über das Web-Dashboard unter *Einstellungen → Firmware-Update* oder per `esptool`) einspielen möchtest, kannst du die aktuellen `.bin`-Dateien hier direkt herunterladen:
-
-| Projekt | Firmware-Download (`.bin`) |
-| :--- | :--- |
-| **⛽ Smarter Tankpreis-Monitor Pro** | **[tankpreis.bin herunterladen](RAW_URLtankpreis.bin)** |
-| **⚡ Smarter Strompreis-Monitor Pro** | **[strompreis.bin herunterladen](RAW_URLstrompreis.bin)** |
-| **📈 Smarter Aktien-Monitor Pro** | **[aktien.bin herunterladen](RAW_URLaktien.bin)** |
-| **🕰️ Smarte Fallblattuhr Pro (12V)** | **[fallblattuhr.bin herunterladen](RAW_URLfallblattuhr.bin)** |
-| **🔔 Smarte Türklingel Pro** | **[tuerklingel.bin herunterladen](RAW_URLtuerklingel.bin)** |
-| **🐷 Smarte Spardose Pro** | **[spardose.bin herunterladen](RAW_URLspardose.bin)** |
-
----
-
 ## 🚀 Kurzanleitung
 
 1. Öffne den **[Circuit Boards & Grain Web-Flasher](https://mlin2133.github.io/Smart-Pro-Flasher/)** in einem Chromium-basierten Browser (**Chrome**, **Edge** oder **Brave**).
