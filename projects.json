@@ -59,4 +59,14 @@
     "dashboard": "http://spardose.local",
     "note": "RX/TX beim Flashen kurz abziehen!"
   }
+  {
+    "title": "☎️ [BETA] Smartes Wählscheiben-Telefon Pro",
+    "name": "Smartes Wählscheiben-Telefon Pro (Beta)",
+    "version": "0.9-beta",
+    "chip": "ESP8266",
+    "firmware": "firmware/telefon.bin",
+    "hotspot": "Telefon-Setup",
+    "dashboard": "http://telefon.local",
+    "note": "BETA-Version: RX (Anruferkennung) & TX (Glocke IN2) beim USB-Flashen kurz abziehen!"
+  }
 ]
