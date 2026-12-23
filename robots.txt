@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mlin2133.github.io/Smart-Pro-Flasher/
