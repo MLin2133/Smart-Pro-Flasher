@@ -1,6 +1,6 @@
 # ⚡ Circuit Boards & Grain – ESP Web-Flasher
 
-Browserbasierter **1-Klick-USB-Web-Flasher** (auf Basis von **ESP Web Tools** / WebSerial) für alle **ESP8266 „Smart Pro“** DIY-Projekte von **[Circuit Boards & Grain](https://github.com/MLin2133)**.
+Browserbasierter **1-Klick-USB-Web-Flasher** (auf Basis von **ESP Web Tools** / WebSerial) für alle **ESP8266 „Smart Pro“** DIY-Projekte von **[Circuit Boards & Grain](https://github.com/MartinMakesTech)**.
 
 👉 **[Web-Flasher jetzt im Browser öffnen](https://mlin2133.github.io/Smart-Pro-Flasher/)**
 
