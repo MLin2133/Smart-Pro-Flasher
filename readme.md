@@ -38,5 +38,5 @@ Browserbasierter **1-Klick-USB-Web-Flasher** (auf Basis von **ESP Web Tools** / 
 
 ## ☕ Unterstützung & ⚠️ Haftungsausschluss
 
-* **Freiwillige Unterstützung:** Wenn dir meine Projekte gefallen und du meine Arbeit freiwillig mit einem Kaffee unterstützen möchtest, freue ich mich sehr darüber: **[GitHub Sponsors – Kaffee spendieren](https://github.com/sponsors/MLin2133)**
+* **Freiwillige Unterstützung:** Wenn dir meine Projekte gefallen und du meine Arbeit freiwillig mit einem Kaffee unterstützen möchtest, freue ich mich sehr darüber: **[GitHub Sponsors – Kaffee spendieren](https://github.com/sponsors/MartinMakesTech)**
 * **Haftungsausschluss:** Die bereitgestellten Firmware-Dateien werden ohne Gewährleistung zur Verfügung gestellt. Das Flashen und der Betrieb der Hardware erfolgen vollständig auf eigene Gefahr.
