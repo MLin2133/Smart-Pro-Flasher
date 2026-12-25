@@ -29,7 +29,7 @@ Browserbasierter **1-Klick-USB-Web-Flasher** (auf Basis von **ESP Web Tools** / 
 
 ## 🚀 Kurzanleitung
 
-1. Öffne den **[Circuit Boards & Grain Web-Flasher](https://mlin2133.github.io/Smart-Pro-Flasher/)** in einem Chromium-basierten Browser (**Chrome**, **Edge** oder **Brave**).
+1. Öffne den **[Circuit Boards & Grain Web-Flasher](https://martinmakestech.github.io/Smart-Pro-Flasher/)** in einem Chromium-basierten Browser (**Chrome**, **Edge** oder **Brave**).
 2. Verbinde deinen **Wemos D1 Mini** per Daten-USB-Kabel mit dem Computer.
 3. Wähle das gewünschte Projekt aus, klicke auf **„Firmware jetzt per USB flashen“** und wähle den passenden USB-COM-Port (`CH340` / `CP2102`) aus.
 4. Verbinde dich nach dem Neustart mit dem angezeigten WLAN-Hotspot und schließe die Einrichtung im Browser ab.
